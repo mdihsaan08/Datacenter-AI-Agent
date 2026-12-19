@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.db
+data_center.log
+latest_incident_report.txt
